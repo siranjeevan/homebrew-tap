@@ -1,6 +1,6 @@
 cask "clipt" do
-  version "1.0.5"
-  sha256 "fc04de4d5e463a68f196dcfdb5663d1539676f51590c1a96a766ec615da7c195"
+  version "1.0.6"
+  sha256 "8b1f8a223e44f2c8e77b209d0105d81ea965e1e4be6f095525afdb6a534b1b76"
 
   url "https://github.com/siranjeevan/Clipt/releases/download/v#{version}/Clipt.zip"
   name "Clipt"
